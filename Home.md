@@ -1,12 +1,3 @@
-##  Instituto tecnológico de Costa Rica 
-##  Luis Diego Noguera Mena 
-##  Algoritmos y Estructuras de Datos II
-##  CE-2103 
-## Área Académica de Ingeniería de Computadores
-
-
-
-
 
 
 ##  Proyecto #3
@@ -24,12 +15,3 @@
 ###  Rojas Madrigal, Andres; 2015098007
 
 
-
-
-
-
-
-
-
-## Semestre I
-## Año 2019
