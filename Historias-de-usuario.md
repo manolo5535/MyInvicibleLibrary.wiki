@@ -21,7 +21,7 @@
   - Implementar un arreglo de discos o una estructura que lo represente.
   - Implementar una forma de escritura de discos.
   - Implementar una forma de lectura de datos en un arreglo de discos.
-  - Implementar una forma de buscar bits de información en un arreglo de discos
+  - Implementar una forma de buscar bits de información en un arreglo de discos.
 # Administrador     
 * Yo como administrador quiero que la gestión de metadata se realiza mediante la sintaxis de SQL.
   - Estructurar un comando "SELECT" llamar los datos guardados en las base de datos.
