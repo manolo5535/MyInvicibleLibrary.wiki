@@ -15,7 +15,7 @@ Yo como usuario quiero las imágenes se guarden en galerias.
 
 **Tareas:**
 
-1. Hacer carpetas que se muestren como galerías hacia cliente
+1. Diseñar una estructura llamada galería.
 
 Yo como administrador quiero que las imágenes tengan un sistema contra fallos de discos RAID 5 para que en el caso de que se pierda la parte de la información esta se pueda recuperar en el momento.
 
