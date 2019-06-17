@@ -44,7 +44,7 @@ Yo como administrador quiero que la información de la metadata sea enviada de f
 Yo como administrador quiero que el sistema contra fallos tenga las funciones “read”,”write” y “seek” .
   
 **Tareas:**
-1. Poner en funcionamiento los métodos de read”,”write” y “seek” en el manejador de raid 5
+1. Poner en funcionamiento los métodos de "read”,”write” y “seek” en el manejador de raid 5
 
 Yo como administrador quiero que la gestión de metadata se realiza mediante la sintaxis de SQL.
 
